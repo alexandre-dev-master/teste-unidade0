@@ -1,4 +1,4 @@
 def main():
-    print("Teste")
+    print("Teste3")
 if __name__ == "__main__":
     main()
